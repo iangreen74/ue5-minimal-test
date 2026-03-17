@@ -1,0 +1,10 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.3",
+    "Category": "",
+    "Description": "Minimal UE5 test project for CritSlice pipeline validation",
+    "Modules": [],
+    "Plugins": [
+        {"Name": "ModelingToolsEditorMode", "Enabled": true}
+    ]
+}
